@@ -1,21 +1,360 @@
 {
- "fetched_at": "2026-12-11 18:02 ～ 2026-12-11 19:40",
- "cache_files": 327,
+ "fetched_at": "2026-12-11 18:02 ～ 2026-12-11 21:14",
+ "cache_files": 768,
  "sources": {
-  "api": 326,
+  "api": 767,
   "web": 1
  },
- "candidates": 8838,
- "kept": 8239,
- "excluded": 599,
- "note": " 抓取说明：已完整抓取 “esp32 robot”“esp32 robotics”“esp32-robot”“esp32 robotarm” 4 组查询；“esp32 robotic” 抓取了一部分；其余按机器人类型、中文关键词和 topic 组合的查询未抓取或未抓全（受 GitHub 搜索限速影响，且后续查询新增很少），因此本分类不是 GitHub 上全部 ESP32 机器人仓库。不含 fork 仓库。",
+ "candidates": 11414,
+ "kept": 9290,
+ "excluded": 2124,
+ "previous_published": {
+  "candidates": 8838,
+  "kept": 8239
+ },
+ "added_kept_vs_published": 1051,
+ "note": " 抓取说明：fetch_esp32.py 中的 45 组查询（关键词、机器人类型、中文关键词和 topic 组合）均已完整抓取，按 star 分段覆盖全部结果页，经 coverage.py 核对无缺失分页。搜索只覆盖这些查询能匹配到的仓库，描述或名称中未出现这些关键词、也没有相关 topic 的 ESP32 机器人项目仍可能遗漏，因此本分类不保证是 GitHub 上全部 ESP32 机器人仓库。不含 fork 仓库。结果经规则过滤和人工复核（包括剔除 GNSS/RTK 测量“流动站”、汽车/太阳能充电控制器等非机器人的 “rover” 项目，以及未体现机器人本体的语音聊天助手项目）。",
  "queries_complete": [
   "esp32 robot",
   "esp32 robotics",
   "esp32-robot",
-  "esp32 robotarm"
+  "esp32 robotarm",
+  "esp32 robotic",
+  "esp32 \"robot arm\"",
+  "esp32 humanoid",
+  "esp32 quadruped",
+  "esp32 hexapod",
+  "esp32 spider",
+  "esp32 \"self-balancing\"",
+  "esp32 selfbalancing",
+  "esp32 机器人",
+  "esp32 机械臂",
+  "esp32 小车",
+  "esp32-s3 robot",
+  "esp32cam robot",
+  "esp32-cam robot",
+  "esp32 rover",
+  "esp32 walker",
+  "esp32 manipulator",
+  "esp32 \"robot car\"",
+  "esp32 biped",
+  "esp32 quadrupedal",
+  "esp32 drone",
+  "topic:esp32 topic:robot",
+  "topic:esp32 topic:robotics",
+  "topic:esp32-robot",
+  "topic:esp32 topic:robot-arm",
+  "topic:esp32 topic:humanoid",
+  "topic:esp32 topic:quadruped",
+  "topic:esp32 topic:hexapod",
+  "topic:esp32robot",
+  "topic:esp32 topic:spider-robot",
+  "topic:esp32 topic:self-balancing-robot",
+  "topic:esp32 topic:robotic-arm",
+  "topic:esp32 topic:mobile-robot",
+  "topic:esp32 topic:ros2",
+  "topic:robot esp32",
+  "topic:robotics esp32",
+  "esp32-cam 机器人",
+  "esp32 人形",
+  "esp32 四足",
+  "esp32 蜘蛛",
+  "esp32 平衡车"
  ],
- "queries_partial": [
-  "esp32 robotic"
- ]
+ "queries_partial": [],
+ "queries_not_started": [],
+ "query_details": [
+  {
+   "query": "esp32 robot",
+   "status": "完整",
+   "total_count": 8074,
+   "new_unique": 8056
+  },
+  {
+   "query": "esp32 robotics",
+   "status": "完整",
+   "total_count": 7479,
+   "new_unique": 771
+  },
+  {
+   "query": "esp32-robot",
+   "status": "完整",
+   "total_count": 6942,
+   "new_unique": 6
+  },
+  {
+   "query": "esp32 robotarm",
+   "status": "完整",
+   "total_count": 33,
+   "new_unique": 0
+  },
+  {
+   "query": "esp32 robotic",
+   "status": "完整",
+   "total_count": 6846,
+   "new_unique": 12
+  },
+  {
+   "query": "esp32 \"robot arm\"",
+   "status": "完整",
+   "total_count": 846,
+   "new_unique": 0
+  },
+  {
+   "query": "esp32 humanoid",
+   "status": "完整",
+   "total_count": 53,
+   "new_unique": 7
+  },
+  {
+   "query": "esp32 quadruped",
+   "status": "完整",
+   "total_count": 197,
+   "new_unique": 22
+  },
+  {
+   "query": "esp32 hexapod",
+   "status": "完整",
+   "total_count": 110,
+   "new_unique": 43
+  },
+  {
+   "query": "esp32 spider",
+   "status": "完整",
+   "total_count": 112,
+   "new_unique": 56
+  },
+  {
+   "query": "esp32 \"self-balancing\"",
+   "status": "完整",
+   "total_count": 294,
+   "new_unique": 41
+  },
+  {
+   "query": "esp32 selfbalancing",
+   "status": "完整",
+   "total_count": 11,
+   "new_unique": 2
+  },
+  {
+   "query": "esp32 机器人",
+   "status": "完整",
+   "total_count": 240,
+   "new_unique": 143
+  },
+  {
+   "query": "esp32 机械臂",
+   "status": "完整",
+   "total_count": 38,
+   "new_unique": 22
+  },
+  {
+   "query": "esp32 小车",
+   "status": "完整",
+   "total_count": 164,
+   "new_unique": 136
+  },
+  {
+   "query": "esp32-s3 robot",
+   "status": "完整",
+   "total_count": 767,
+   "new_unique": 28
+  },
+  {
+   "query": "esp32cam robot",
+   "status": "完整",
+   "total_count": 72,
+   "new_unique": 13
+  },
+  {
+   "query": "esp32-cam robot",
+   "status": "完整",
+   "total_count": 556,
+   "new_unique": 8
+  },
+  {
+   "query": "esp32 rover",
+   "status": "完整",
+   "total_count": 901,
+   "new_unique": 626
+  },
+  {
+   "query": "esp32 walker",
+   "status": "完整",
+   "total_count": 28,
+   "new_unique": 19
+  },
+  {
+   "query": "esp32 manipulator",
+   "status": "完整",
+   "total_count": 108,
+   "new_unique": 48
+  },
+  {
+   "query": "esp32 \"robot car\"",
+   "status": "完整",
+   "total_count": 436,
+   "new_unique": 0
+  },
+  {
+   "query": "esp32 biped",
+   "status": "完整",
+   "total_count": 37,
+   "new_unique": 4
+  },
+  {
+   "query": "esp32 quadrupedal",
+   "status": "完整",
+   "total_count": 155,
+   "new_unique": 0
+  },
+  {
+   "query": "esp32 drone",
+   "status": "完整",
+   "total_count": 1404,
+   "new_unique": 1295
+  },
+  {
+   "query": "topic:esp32 topic:robot",
+   "status": "完整",
+   "total_count": 210,
+   "new_unique": 0
+  },
+  {
+   "query": "topic:esp32 topic:robotics",
+   "status": "完整",
+   "total_count": 1453,
+   "new_unique": 1
+  },
+  {
+   "query": "topic:esp32-robot",
+   "status": "完整",
+   "total_count": 7,
+   "new_unique": 0
+  },
+  {
+   "query": "topic:esp32 topic:robot-arm",
+   "status": "完整",
+   "total_count": 44,
+   "new_unique": 1
+  },
+  {
+   "query": "topic:esp32 topic:humanoid",
+   "status": "完整",
+   "total_count": 4,
+   "new_unique": 0
+  },
+  {
+   "query": "topic:esp32 topic:quadruped",
+   "status": "完整",
+   "total_count": 28,
+   "new_unique": 0
+  },
+  {
+   "query": "topic:esp32 topic:hexapod",
+   "status": "完整",
+   "total_count": 22,
+   "new_unique": 0
+  },
+  {
+   "query": "topic:esp32robot",
+   "status": "完整",
+   "total_count": 0,
+   "new_unique": 0
+  },
+  {
+   "query": "topic:esp32 topic:spider-robot",
+   "status": "完整",
+   "total_count": 2,
+   "new_unique": 0
+  },
+  {
+   "query": "topic:esp32 topic:self-balancing-robot",
+   "status": "完整",
+   "total_count": 43,
+   "new_unique": 1
+  },
+  {
+   "query": "topic:esp32 topic:robotic-arm",
+   "status": "完整",
+   "total_count": 60,
+   "new_unique": 3
+  },
+  {
+   "query": "topic:esp32 topic:mobile-robot",
+   "status": "完整",
+   "total_count": 32,
+   "new_unique": 1
+  },
+  {
+   "query": "topic:esp32 topic:ros2",
+   "status": "完整",
+   "total_count": 201,
+   "new_unique": 39
+  },
+  {
+   "query": "topic:robot esp32",
+   "status": "完整",
+   "total_count": 240,
+   "new_unique": 0
+  },
+  {
+   "query": "topic:robotics esp32",
+   "status": "完整",
+   "total_count": 1654,
+   "new_unique": 0
+  },
+  {
+   "query": "esp32-cam 机器人",
+   "status": "完整",
+   "total_count": 2,
+   "new_unique": 0
+  },
+  {
+   "query": "esp32 人形",
+   "status": "完整",
+   "total_count": 6,
+   "new_unique": 4
+  },
+  {
+   "query": "esp32 四足",
+   "status": "完整",
+   "total_count": 23,
+   "new_unique": 3
+  },
+  {
+   "query": "esp32 蜘蛛",
+   "status": "完整",
+   "total_count": 1,
+   "new_unique": 0
+  },
+  {
+   "query": "esp32 平衡车",
+   "status": "完整",
+   "total_count": 4,
+   "new_unique": 3
+  }
+ ],
+ "exclusion_reasons": {
+  "与机器人无关": 269,
+  "遥控器/手柄/通信配件": 63,
+  "与机器人无关的项目": 102,
+  "与机器人无关的项目（rover/walker/spider 等词另有含义）": 71,
+  "非 ESP32 主控的机器人": 18,
+  "个人作品集/主页，不是机器人项目": 20,
+  "个人作品集/主页": 42,
+  "无人机/飞控项目": 41,
+  "库/SDK/通用工具": 109,
+  "语音助手/AI 助手生态（未体现机器人本体）": 52,
+  "软件界面/仿真/服务端（非机器人本体）": 70,
+  "无人机/飞控项目，不是地面机器人": 1196,
+  "开发板/控制器/通用硬件": 37,
+  "awesome 资源列表": 2,
+  "GNSS/RTK 测量“流动站（rover）”，不是机器人": 21,
+  "课程/学习资料合集（非具体机器人项目）": 4,
+  "软件机器人/聊天机器人（Discord、Telegram 等 bot），不是实体机器人": 3,
+  "软件工具（如编程智能体框架），不是实体机器人": 2,
+  "未提及 ESP32": 1,
+  "课程合集/示例": 1
+ }
 }
