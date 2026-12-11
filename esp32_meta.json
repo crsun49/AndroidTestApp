@@ -1,0 +1,21 @@
+{
+ "fetched_at": "2026-12-11 18:02 ～ 2026-12-11 19:40",
+ "cache_files": 327,
+ "sources": {
+  "api": 326,
+  "web": 1
+ },
+ "candidates": 8838,
+ "kept": 8239,
+ "excluded": 599,
+ "note": " 抓取说明：已完整抓取 “esp32 robot”“esp32 robotics”“esp32-robot”“esp32 robotarm” 4 组查询；“esp32 robotic” 抓取了一部分；其余按机器人类型、中文关键词和 topic 组合的查询未抓取或未抓全（受 GitHub 搜索限速影响，且后续查询新增很少），因此本分类不是 GitHub 上全部 ESP32 机器人仓库。不含 fork 仓库。",
+ "queries_complete": [
+  "esp32 robot",
+  "esp32 robotics",
+  "esp32-robot",
+  "esp32 robotarm"
+ ],
+ "queries_partial": [
+  "esp32 robotic"
+ ]
+}

@@ -1,0 +1,1904 @@
+{
+ "xrobot-org/XRobot": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "BrianPugh/belay": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "livekit/client-sdk-esp32": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "GCY/ESP32-CAM-MJPEG-Stream-Decoder-and-Control-Library": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "STEMpedia/Dabble": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "edison-js/Edison": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "kevinmcaleer/Snakie": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "teruyamato0731/Chassis": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "MianIdrees/mpu6050_interfacing_with_ESP32_using_ESP-IDF": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "zischknall/BohleBots_BNO055": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "probot-studio/probot-core": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "dunknowcoding/RoboServo": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Robottude/Armando": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "alloyrobotics/alloy-logger-arduino": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "NingZiXi/robot_motion": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "gr82morozr/esp32-common": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "kelasrobot/KelasRobotTime": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Erriez/ErriezRobotDyn4DigitDisplay": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Erriez/ErriezRobotDynKeypad3x4Analog": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "LluisV/Kinematics": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "ycharfi09/ypsilon-script": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "AERL-Official/AERL-C-Framework": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "danieleschmidt/liquid-edge-lln-kit": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "grnwaveworkshop/TeensyLink": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "zero-labsco/flutter_rtc_link": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "api-evangelist/viam": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "dancxjo/conduit": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "KalenTang666/OpenSkill": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "EssyyD/Esp32EasyBoard": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "AvantMaker/AvantPinSet": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "VbsmRobotic/esp32_cam_ros2": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "spuzzell/ros2-esp32-bridge": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "microbotsio/CodeCell": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "salvatoreraccardi/OBJEX_LINK": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "SRA-VJTI/sra-board-hardware-design": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "SRA-VJTI/sra-board-component": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "deaafrizal/cuybot-rtos": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "RoboticsBrno/RB3204-RBCX": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "RoboticsBrno/RB3201-RBControl": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "silvioviscuso/ESP32-REACTJS-DEVKIT": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "BeamCruzer/InventIQ": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "msquared66/XIAO-ESP32S3-HAT-module": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "RCMgames/RCM-Hardware-BYTE": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "Kdang143/ESP32-Buck-Converter": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "bluleap-ai/telematic-esp32": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "bartsil/Mini-AI-Camera-Module": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "genielabs/homegenie-mini": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "mirkosertic/Megahub": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "carlinkkit/ESP32-Box3": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "pablomarquez76/PS4_Controller_Host": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "astrix884/ESPNOW-based-10CH-RC-Controller-": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "KiraFlux/esp32-djc": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "sowetom/ESP32_NRF24_TX_RX": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Cyrilanthony777/Simple-RC-Transmitter-ESP32": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Arka-Manna/Transmitter-on-ESP-NOW": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "MdMizanurRahman1205/DIY-11-Channel-RC-Transmitter-BATMAN-Edition-ESP32-nRF24L01": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "ncmreynolds/sticky": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "OPRobots/IRStart": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "grafisoft/GamePad_Wifi": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "forgevolt/Transmitter": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "TomOnderwater/WiFiController": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "AnthonyScalise/MicroBot32_WebControl": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "double-thinker/badge_controller": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "dabonetn/HeroJR-BluetoothAdapter": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "TheBIGduke/Joystick-Wireless-Control-for-ROS2": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "abharadwaj5/ros2-joystick-mqtt-bridge": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "kishore-saravanan/ros2-android": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "mmoschenskikh/OTTO-Control-App": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "AnthonyScalise/x": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "CX-ArtLab/BoopFace": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "hansj66/stride-mechanica": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "rupac4530-creator/simuforge-studio": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "whoisenescan/RoboComp-a-3D-robotic-and-hardware-app-pre-Alpha": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Jalokimograd/godot-line-follower-simulator": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Kinin-Code-Offical/robotwin-studio": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "actamayev/lever-labs-server": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "mk14ray/RIO-XIAO-ESP32-S3-Gemini-Live-Voice-Assistant": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "joaoguirunas/team-os": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "shinjiyu/onlyclaws-esp": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "zinikus/Home-Appliance-Remote-Control": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "uagainshadow/UAP-Crash---Pineapple-Wallpaper-Stickers": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Tomas-Kuchta-FPV/Open-ESPilot": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Heritage0604/Esp32-Flight-Controller": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "grafisoft/x": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "phileasdg/JoyThermalCam": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "AhmadFazriNursamsi/Dispenser-ESP32-IR-Sensor-with-Buzzer": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "alialldoboni/car-plate-reader-esp32": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "omerfaruk-aran/caysever_robotea": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "SasaKuruppuarachchi/esp32_timersync-open": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "wbz2006/RM-MotorBench": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "cleborgne-pro/DumbyLuba": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "fh1m/mongla_ws": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "bharath5673/ros_ws": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "AnbuKumar-maker/ESP32-ESP32CAM": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "migit/robotics-portfolio": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "zahid-khan-18/portfolio": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "vivek5391/vivek5391.github.io": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "W-N-R/My-Electronics-Embedded-Systems-Project-Hub-": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "ManavLakhani24/My-Electronics-Embedded-Systems-Project-Hub-": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "kreier/ESP32": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "skunal3318/ESP32_Projects": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "tushar2704/ESP32-Community": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "muhpuc40/RoboticsBootcamp1.0_IoT_Session": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "mksa854/SmartMethods-Task2-IOT": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "amiin-iot-robotics/Smart-IoT-Parking-System-ESP32-Blynk-": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Resinchem/Robot-Car-Timer": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "berrak/wav-files-to-arduino-talkie-lpc": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Nguyenidkskibidi/halo-aegis-core": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "titfly77-cyber/emotion_screen": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "AnthonyScalise/y": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "justlovescience/MKS-XDRIVE-MINI": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "alexej-pucek/ESP32-Learning-Projects": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "kuaman-student/robotics-learning-lab": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "sanath2003git/cpp-robotics-learning": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "mmlongh/learning-robotics": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "gabrielevierti/learnelectronics": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "navion": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "perritopiloto/Salesianos-la-Cuesta-Cybersecurity-Learning-Project-2026-": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "mohammednafees1007-hub/navion-robotics-workshop": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Jevan-National-University-of-Singapore/ESP3201_Machine_Learning_in_Robotics_and_Engineering": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "jammujayakrishna/Robotics_Sensor_Reference_Guide": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "selimerkanoguz/ESP32-Home-Assistant-Ekran-Uygulamasi": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "AdhvikaECE536/RobotEmoji_OLED-ESP32": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "anushkavishwakarma747-pixel/x": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Ramahabir/6-DOF-Robotics-Arm-Dynamixel": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "ecokater/-OpenMV-STM32-tennis-pickup-robot": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "ArunaSadeepa/Bimanual-Tele-Rehabilitation": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "hajimi-yzy/fibocom-iot-2026--hexapod-ai-rescue-robot-zhixun-": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "GigaOhms/Line-Flow-Robot": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "mohammadbrd/Quadruped-Spider-Robots": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "karnikaduraisamy2795-dotcom/automatic-ceiling-cleaning-robot-with-camera-guided": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "huangjunsen0406/py-xiaozhi": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "techmiguel/neo-robot": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "aferscapstone/aferscapstone.github.io": {
+  "keep": true
+ },
+ "Agungagr/agungagr.github.io": {
+  "keep": true
+ },
+ "VIDAKHOSHPEY22/Dumirror_Robo": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "indian-aman/NLTP-Arduino": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Kronbii/easyPID": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "basicmicro/basicmicro_arduino": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "richcreations/imud-arduino": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Unimakers/espresso": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Shen-Ming-Hong/singular-blockly": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "NEWSLabNTU/nano-ros": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "sredsol/Blockly-MicroController-studio": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Deotaland/Agent_link": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "LaboratorioGluon/BtRobotController": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "bayrem-gharsellaoui/pio-micro-ros": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "cadenpage/Feetech-ST3215-Motors": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "DanielRajChristeen/ESP32-UART-to-Servo": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "kassam-99/Servo-Motors": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "chrisdreid/esp32_odrive": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "dev1-2/sb3-to-mcu": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "chandru31lab/-ESP32-TB6612FNG-Dual-DC-Motor-Control": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "koebelt/KoebeltLink": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "HopeTailor/ht_vl53l1x_driver": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "priyanshuwaghdhare/TOF_Sensor": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "ErdiTech/erdi-lrf-esp32-micropython": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "JonasAtelier/mcu-tof": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Keshav11-coder/Firmus-SDK": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Albertcorn92/Delta-V": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "lanjuni-davit/PerseusS3": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "Mritunjay5511/ESP32-Multi-Motor-Controller-Board-": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "Protonverse-Labs/proton-ai-core-vision-plus": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "joseppii/PhylaxSensorControllerMK2": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "omrfrkmll/CANBUS-Stepper": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "devantech/ESP32LR88_firmware": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "devantech/ESP32LR42_firmware": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "itsujwal20/ESP32-RoboCore-V1": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "bejaouihamza/CUSTOM_ROBOT_PCB_WITH_ESP32": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "kawashimaken/esp32-joystick-remote-control-servos": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "j-zager/esp32-bluepad32-buwizz-controller": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "ShravanaHS/ESP32-UDP-Controller": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "wallieonline/worc-robot-controller-esp32c3": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "moononournation/ESP32VideoRemote": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "actionoise/ESP32_WalkeremoteGatewayBLE": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Wissemtriki/RC-Transmitter": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "AJ-electronics/Remote-Control": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "greattomar/Drone-Transmitter-using-ESP-NOW-Protocol-": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Nondzu/esp32-rc-pwm-capture": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "sfwa/twai-bridge": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "yaarya/V2V-prototype-using-esp32": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "deanturk/Ardumower-ESP32-Comunication-BT-ESP32": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "mediocre9/smart-link": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Python736/servo-bench": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Nafiz001/logarithm-techathon": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Gager-Git-life/Raspberry-Intelligent-Voice-Robot": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "kuteo-git/robot-esp32": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Albert-Benavent-Cabrera/Robot-Core": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Albert-Benavent-Cabrera/Robot-Core-Display": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "CursedPrograms/NINA": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "CursedPrograms/RIFT": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "S1ntinel/esp32s3-wireless-ota-cli": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "vb3227/telly": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "ungabungamd-pixel/benchwright": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "sparrow-decider/sparrow-decider": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "ananda-tora/FoxDynamiX": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "aryan-dev24/Robocraft": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "sachu018/UGV_Tracker": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "sumoon-robotics/FAST-LIVO2-ROS2-Arduino-Nano-ESP32-WiFi-NTP-time-synchronization": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "sumoon-robotics/Lora-Warning": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "zerosugar12/re202-robot-monitoring-dashboard": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Zhaba141/compass-studio": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "zhao0524/Rivet": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "hisyamyasidp/3-DoF-Arm-Simulation": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "thanhzper1702/robot-simulator": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "2005sojid/drone-sim": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Arwamo7med-wq/RoboRescue-RL": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "alpha1238909/swarmlink": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "SecTrev/MicroDrift": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Chandrakiran-08/Orc-Vison": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "guptuv/Position-Orientation-and-Motion-Tracking": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "KornbotDevUltimatorKraton/roboreactor-esp32-api": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "ZieTech-dev/app_cacao_guard_ai": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "AshishY794/oled-animation-examples": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "snehchandel/Pipsphere": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "K-Mahabub/phone-bot": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Ddhruv-IOT/Embedded-Systems-RAIoT-Labs": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "karmasta13/iot-station": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "mahansh564/ESP3201-Assignments": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "LittleGrey-xhh/embedded-learning-log": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Jjateen/AIOT-Workshop": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Robotisim/robotics-development-fundamentals": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "STC71/ligaRobotica": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "nazdravan/ursoaia-edu.online": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "MrEchoFi/EchoFi_BoX_V1-": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "MrEchoFi/EchoFi_Pocket_Server.": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Lanrewaju2020/osun-smart-plant-waterer": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "IrrelevantOnGit/Hybrid-Solar-Yield-Maximizer--Team-Helios-": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "CarloPalanca/Project-Aeolus": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "EPICPJM05/ABHAR": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "kaviles22/EMG_SignalClassification": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "steven-tbd/touchdesigner-pca9685-servo-control": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Asmithcodes/Wireless-Headtracking-System": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "meetpotdar777/Active-Resistance-Haptic-Rehabilitation-Glove": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "TobyM-engineering/Iron-Man-Gauntlet-Mark-1": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "CyberLab-duino/robotcam-esp32": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "makerspet/ebook": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "techb/Esp32Campy": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Crayfe/Crayfe": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "germartino/Warehouse-Automation-Systems": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "harshita042-more/DISTANCE-MEASUREMENT-USING-ESP32": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "SwizzlanderXYZ/V.E.S.T.A.": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "NamanS55/V.E.S.T.A-Versatile-Environment-for-Terrestrial-Economy-": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "jacktan562688/Engineering-Foundations": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Codydeev/Firmware-Embedded_systems": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "hantanHugues/esp_convoyeur_platrformIO": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "AlexCao911/Hanabi": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "alesmordino/My-Electronics-Embedded-Systems-Project-Hub-": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "altarians05/DIYPortableweatherStation": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "altarians05/DIYPortableweatherStationWOOD": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Arezki-Cherfouh/Smart-Trash": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Asilhub/smarthome": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "bhanurajpoot04/traffic-robot": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "dasadityashekhar/ESP-Basics": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "madheshiyaraj562-cmyk/Weather_Station": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Mohamed-Essam-1/Smart-Garage-V2": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "moudrkat/ai-in-your-hand": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "nijandangal/Arduino-Esp32-Projects": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "talha88001/chip-pk-knowledge-hub": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "TylerAdamMartinez/Hardware-Design": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "vivek-deshmukh-engg/Smart-Vehicle-Accident-Detection-and-Alert-System-Using-IoT-and-Machine-Learning": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "1748988155/newera": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "3B00D-0/capstone-projects": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "AAC-Open-Source-Pool/Tin-Reloader": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Aditya-code-ai/IoT-Precision-Automated-Irrigation-System-IRRIGO": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Ailar01/Robotics_FinalProject_ESP32_PlantMonitor": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Alcije/ESP32_projects": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "ajmechatron/AjMechatron": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "anshi5/Swivel-Angle-Prediction": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "ayoubmek/VisionSoil": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "pratik252004-proton/VerdantEye_Smart_Flower_Pot": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Osama-Abd-El-Mohsen/LifeSaver-Autonomous-Drive-System-LADS-Graduation-Project": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "karan-placeholder": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "eeminionn/eeminionn": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "carter-howell/carter-howell": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "AnasHussaink/AnasHussaink": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "Samthy2001/Samthy2001": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "Suryansh9369/Suryansh9369": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "MrUltron/Jayabeersutar": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "HESHI-bit/robot-training-portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "eemreinceer/Robot_Arm": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "LUCIFER-1235/Engineering-Projects-Portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "MehediEEE45/pcb-portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "ayaxyoxonov130/engineering-portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "Abhishek4650/robotics-engineering-portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "AstroMyth101/Soft-Robotic-Glove-Portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "hariprasannakarthick/line-following-robot": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "ALI-IOI/RIHITOS-JOURNAL": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "fahadjanjua302-dev/exploration-robotics-internship-log": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "Ishu1519/YKM-FC": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "greyghstt/Advanced-Robotics-Project": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Ishu1519/ESP-FC-ESP-NOW-Web-RC": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "KHALEDNOAMAN/DroneCtrl": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "alexandru-niculae/Autonomous-Drone-AD-1": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "kaustubhgangurde/bird-drone": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Unieggy/voice-controlled-ground-aerial-robot": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Dierumox/Two-axis-thrust-vectoring-Y6-drone": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "anteiku-org/dim-star": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "aarushshuk04-dotcom/ESP-32-based-Object-detection-based-drone-with-AI-model": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Davidpereira2803/tello_mixed_reality_handcontrol": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "ErykHalicki/barryDrone": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "FatihAksoyEEE/ESP32_Drone": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Ha22yX/Mother-Ship-Docking-Drone-System": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Jayavisaag/AI-Drone": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Kaiwen-Zhou/mini-drone-flight-controller": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "kirillpetrunko/UAV-Gas-Sensing-Platform": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Muhammadfahadkhan-max/ESP-Based-Quadcopter-Drone-System": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "paraggole/WROOM32D": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "sarreola07/VENATOR": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "yogesh031020/warehouse-drone-v2": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "yogesh031020/wifi-follow-me-drone": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "AmanTugolbekov/Hyperion_drone_firmware": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "barath0508/ESP-DRONE": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "CursedPrograms/ARIA-Robot-v00": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "hannesgook/mantis": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "javtl/Aegis-Quad": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "KanishkaHarwani/ESP_Drone": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "nikabyn/quadstorm": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "OriginalGoodUsername/esp32-quadcopter": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "ramuroy/aegis": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "shaiknavedahmed/ai-uav-crop-monitoring": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "SOLDiER-Baibhav/Flight-Controller-ESP-and-Stm32": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "troyfrancoceldran-ctrl/-Edge-AI-Flight-Controller-Autonomous-Quadcopter-Stack-ESP32-MAX78000-": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "yoonjeffrey5387/Autonomous-Tracking-F450-Quadcopter": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Yugandhar-112/Person-Counting-Via-Drone": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "forgetheworlds/drone-rl": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "BismaRafique7/cropcare-robot": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "grep265/drone-pad-tracker": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "Ha22yX/UWB-Project": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "medboughrara/Bionic-Flying-Duck-Robot": {
+  "keep": false,
+  "reason": "无人机/飞控项目"
+ },
+ "rootkid101/control_software": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "nthnn/VoxHAUT-Roamer": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "Kitjesen/WORM_STM32": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "ShivamMathtech/arduino-car-hc05-module": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "big-yellow-duck/Automated-Fire-Extinguisher-Robot-powered-by-Jetson-Nano-2GB": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "Tonic4to/Sentinel-Vision-Platform": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "xiaojie-yahu/xiaozhi-esp32-music-wechat": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "dakeqi/xiaozhi-esp32c3-supermini": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "Tru-Minchester/esp32-s3-ai-robot": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "constantinescu2013/puck-home-assistant": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "dzikus/esphome-xbot": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "lmartinez51/esp32s3-camila": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "jaiverma38/JAIKU": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "jeremyDevios/energyMonitorESPHome": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "zharas2000-kz/esp32-ai-robot-server": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "Eliyas3/AIPoweredCropIntelligenceRoverVoiceAssistance": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "rohaan2802/Robotics_Repository": {
+  "keep": false,
+  "reason": "课程/学习资料合集（非具体机器人项目）"
+ },
+ "devwithchai/MobileRobotics": {
+  "keep": false,
+  "reason": "课程/学习资料合集（非具体机器人项目）"
+ },
+ "behshadnorouzi/esp32-motor-control": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "blenderlab/Robotic_SDK": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Grafito-Innovations/grafito-canstepper": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Ivanjuniior/ArgosLineSensorSVK": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "nathandunk/EspRobotControl": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "nthnsdev/RCArmDrive": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "TNY-Robotics/SDK-TS": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "TrippleXs/RoboServo": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "abdallah-shehawey/NiroTronixMotorDriver": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "alexey-zhurba/RoboApi": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "alloyrobotics/alloy-storage-sdk": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Amitkumar-atl/MX1508_ESP32": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "AndrewwSSS/MotorControl": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Arjun-2005aa/FlexML_SDK": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "beckboan/tracer": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "chipxatech/chipxa-library": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Elijahp2022/esp32_encoders": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "fprLuizZ/ESP32Kinematics": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Freenove/Freenove_ESP32_Robot_Dog_SDK_for_Arduino_IDE": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "GilS97/FieldTelemetry": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "hackyday/codeyrocky-firmware": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "KeremAlperBatal/ESP32WifiDriveStation-Library": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "kezhang29/SEA-ESP32-Robot": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "kidsblock/ai_bot": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "lfranke42/dezibot-android-sdk": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Looping-Labs/qtrxa-sensors-bar": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "machine-contact-layer/mcl-sdk": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "mehmetakifcakr/OpenRobotKit": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "n2048-creative-technology/BLEControllerBridge": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "nqn524/RCControl": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "nubbsterr/AsyncWebServerESP32": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "pvtrjs/BKIT_Robotics": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Rafeul1997/ESPCar": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "rojohlerr/MDP-value_iteation-library-for-Mobile-Robot": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "skysdottir/potatomelt-esp32": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "spivakdm/rbussi-micropython": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Sthymuli/sthymuli_micropython": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "The-RoboTUM/Forrest_LL_Library": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "tpt-solutions/tpt-hands": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "UCA-RBEG/diff_drive_arduino_esp32": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "Vinayyadavgithub/Servo-kinematics": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "wendersondiazx/CristalEye": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "xiao-robot-kit-old/xiao_robot_kit_idf": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "siegzeon0079/knexflow-rework": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "projectbin07-stack/nrf24-telemetry-link": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "afei120099-sketch/agent-skill-lvgl-eyes": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "calligraphysystems-admin/vibe-hardware-mcp": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "akjallow/Rob_Core": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "AvishkaVishwa/RoboCore_2.0": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "Massmore/SKU-1020_MOMO": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "Rahber-Saeed/Blue-Blaster-ESP32-Dual-2.4GHz-Radio-Battery-Charger-Board": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "aayan-garg/Custom-ESP32-C3-Mini-Development-Board-": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "akashp05/ESP32-Development-Board": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "Vikramreddy17/IIClub-ESP-Board-V2": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "Super169/RobotControl_v3": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "lexuantung9999/SGT_Robotics_Controller_v1.0": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "erebusnz/esp32-toy-motor-controller": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "whitney-placeholder": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "Humobot1812/Smart-Multi-Protocol-ESP32-Transmitter": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "pol-valero/radio-controller-pcb": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Boston-Robot-Hackers/dome_pad": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "fpaupier/car-transmitter": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "naazpro3/ACTransmitter": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "ruediheimlicher/RobotAuto_T": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "SethHibpshman/EWU-ASME-SDC-2027-Transmitter": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "shazahradz/KRAI-ESP32-ESP-NOW-Remote-Control": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "tianxiaogua/robot-handle-remote": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "tianxiaogua/robot-handle-remote_hard": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "umyt-rovshenov/OmniRC": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "umytrovshenov-cmd/OmniRC": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "jolly-wright/esp32_joystick_controller": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "rachnakadam24/robot_wireless_communications": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "diegobruvhrpiugvjrigjtibjte/Cyber-Rover-Pro": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "diegobruvhrpiugvjrigjtibjte/Cyber-Rover-Pro.": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "iJainamJain/twip-3d-simulator": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "AGSweeney/EnIP_DX200_Simulator": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Build-X16/BUILD-X": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "duschanovmaksadbek-bit/robotics-simulator": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "manseder/engineering-labs": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Math-Baba/Robot_MQTT_Simulator": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "mfaiqrofifi/LabFleet-Control": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "smabo-smartphone-robot/smabo-sim": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "socdevvv/xiaozhi-face": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "xcale42/test": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "yxnt15/robot-arm-controller": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "PriyanshuDdev/Esp32-FPV-Simulator-GTA-IRL-": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "jarnaljitsingh/aisle-robot-app": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "Island-Machines/foc-actuator-bench": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "mymyuy/My-Portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "pecordeiro/mechatronics-lab": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "RachitGupta-creator/Rachit-Portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "RushiOnRise/12-Weeks-Embedded-Robotics": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "SaintFStudios/Jeremiah_StFleur_Portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "SAKTHIVEL-MOORTHI/SAKTHIVEL_RESUME_2025": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "Samarth8612/Robotics-Projects": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "sanketmali2409/My_Portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "santhanampughal/esp32_projects": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "vicentebohlealveal/vicente-bohle-software-portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "wsf8848/RoboticsPortfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "yanbuilds/robotics-journey": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "zackop71/Narayan-Tiwari": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "GlowRoot229/My-Portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "GREENMAN-source/dhanvanth-portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "jaswin-codes/jaswin-portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "jilu356/physical-robotics-journey": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "krishnarustagi68-cell/krishnarustagi68-cell": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "Lukas-Bohez/robotverkoper-portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "Mariham-e/Engineering-portfolio": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "Muthuram30/Muthuram30": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "chaizedong73-arch/smart-robot-beginner": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "ishtiaqmahmood/Arduino-Projects-Code": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "AdityaTerdalkar/Robotics-Projects": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "TomasBaubllys/ESP32_Room_Monitor": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "Abdullah-BS/Robotics-Summer-Training-2023": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "BRAHAAND/L298N-test-esp32": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "SihamBeldjoudi/ROS-MQTT-Bridge-for-ESP32-and-ROS": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "CarlosGVA-cyber/ECOBOT": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "madscientistvideos/code-for-youtube-videos": {
+  "keep": false,
+  "reason": "课程/学习资料合集（非具体机器人项目）"
+ },
+ "JYDayTime/ELECTRONICS_MAKER_ESP32": {
+  "keep": false,
+  "reason": "课程/学习资料合集（非具体机器人项目）"
+ },
+ "potdarprachi/ESP32-PCB": {
+  "keep": false,
+  "reason": "开发板/控制器/通用硬件"
+ },
+ "deivisbeltran97-code/cronometro-iub-esp32": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "daqiqhamdan399-alt/Numo-Robot": {
+  "keep": false,
+  "reason": "与机器人无关的项目"
+ },
+ "krrishcoder/robot_car_controller": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "RAMKISHORMB/RoboTraverse-Obstacle-Moving-Robot-Automation": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "kentswitch/mqtt-robot-controller": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "feriel-dotocom/fenoriel": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "2026-BTS-UNI-Car/unist_orachard_dashboard": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "inayina/ros2-robot-digital-twin": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ }
+}

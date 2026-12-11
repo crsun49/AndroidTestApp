@@ -1,0 +1,20 @@
+{
+ "makerspet/oomwoo": "开源扫地机器人。",
+ "dorianborian/sesame-robot": "基于 ESP32 的开源、低成本迷你四足机器人。",
+ "stack-chan/stack-chan": "由 JavaScript 驱动、基于 M5Stack 的超可爱机器人。",
+ "Skythinker616/foc-wheel-legged-robot": "新型结构轮腿机器人的开源资料，包括机械设计、电子设计、算法仿真和软件开发。",
+ "jamro/tiny-engineer": "小型桌面机器人，把 AI 编程助手实体化，会根据读文件、思考、写代码等状态做出相应动作。",
+ "PetoiCamp/OpenCatEsp32-Quadruped-Robot": "基于 ESP32 的开源四足机器宠物框架，用于开发波士顿动力风格的四足机器人，适合 STEM 教育。",
+ "StarmoonAI/Starmoon": "用于陪伴、娱乐、教育等场景的对话式 AI 设备与软件框架，基于 ESP32 和 LLM，也可用于 DIY 机器人。",
+ "michaelkubina/SpotMicroESP32": "SpotMicro 四足机器人的改进版，优化为免支撑 3D 打印，使用 ESP32-DevKitC 做底层电子控制。",
+ "OttoDIY/OttoNinja": "可自己动手制作的忍者造型机器人，模块化教育机器人，能行走和滚动。",
+ "TNY-Robotics/TNY-360": "TNY-360 机器人的源代码和 3D 模型。",
+ "simplefoc/Arduino-FOC-balancer": "基于云台无刷电机和 SimpleFOC 库的模块化 Arduino 两轮自平衡机器人。",
+ "brianzhibo-design/RealWorldClaw": "让任何 AI 获取任何物理能力的开放平台，基于 3D 打印和开源硬件。",
+ "ikrammert/RobotSupurge-With-WebSocet-ESP32": "基于 ESP32、使用 WebSocket 控制的扫地机器人。",
+ "AlanRuir/OpenRD": "基于 RK3588、ROS2、Flutter 和 ESP32 的开源远程驾驶小车项目，支持低延迟视频回传、浏览器/移动端控制和手柄输入。",
+ "boundary-x/ai_handpose_robot_arm_esp32": "基于 ESP32 的 AI 手势识别机械臂项目。",
+ "nandini-ag08/Project-X--Line-maze-solver-tasks": "ESP32 循线迷宫求解机器人：PID 控制、加权质心传感和 DFS 迷宫求解，用于 LMS/Meshmerize 选拔任务。",
+ "vikas-meu/ST3215_robot_head_using_opencv": "使用 ESP32 和 ST3215 舵机驱动器控制两个舵机，实现机器人头部的偏航和俯仰。",
+ "yunyu67/xiaozhi-esp32-new": "基于 ESP32-S3 的语音 AI 机器人，小智 v2.2.6。"
+}

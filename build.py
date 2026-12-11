@@ -2,6 +2,15 @@ import json, html, os
 raw = json.load(open('raw_full.json'))
 zh = json.load(open('zh.json'))
 date = open('date.txt').read().strip() if os.path.exists('date.txt') else ""
+
+# ESP32 机器人分类（独立数据，不与日/周/月热门混合）
+esp32 = json.load(open('esp32_repos.json')) if os.path.exists('esp32_repos.json') else None
+zh_esp32 = json.load(open('zh_esp32.json')) if os.path.exists('zh_esp32.json') else {}
+esp32_meta = json.load(open('esp32_meta.json')) if os.path.exists('esp32_meta.json') else {}
+if esp32 is not None:
+    miss = [x['full_name'] for x in esp32 if x['full_name'] not in zh_esp32]
+    if miss:
+        print("WARNING missing zh_esp32:", len(miss), miss[:20])
 labels = {"daily": ("今日热门", "今日新增"), "weekly": ("本周热门", "本周新增"), "monthly": ("本月热门", "本月新增")}
 
 missing = [x['name'] for k in raw for x in raw[k] if not zh.get(x['name'])]
@@ -19,8 +28,30 @@ def table(key):
     pager = f'''<div class="pager"><div class="pinfo"></div><div class="pbtns"></div><label class="psize">每页 <select aria-label="每页显示数量"><option value="20" selected>20</option><option value="50">50</option><option value="100">100</option></select> 个</label></div>'''
     return f'''<table><thead><tr><th>#</th><th>仓库 / 简介</th><th>语言</th><th class="num">总 star</th><th class="num">{labels[key][1]}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>{pager}'''
 
-tabs = "".join(f'<button class="tab{" active" if k == "daily" else ""}" data-t="{k}">{labels[k][0]}</button>' for k in labels)
-panels = "".join(f'<section id="{k}" class="panel{" active" if k == "daily" else ""}"><h2>{labels[k][0]} <span>{len(raw[k])} 个仓库</span></h2>{table(k)}</section>' for k in labels)
+PAGER = '''<div class="pager"><div class="pinfo"></div><div class="pbtns"></div><label class="psize">每页 <select aria-label="每页显示数量"><option value="20" selected>20</option><option value="50">50</option><option value="100">100</option></select> 个</label></div>'''
+
+def esp32_panel():
+    if esp32 is None:
+        return "", ""
+    rows = []
+    for x in esp32:
+        n = html.escape(x['full_name'])
+        desc = html.escape(zh_esp32.get(x['full_name']) or "暂无简介")
+        lang = html.escape(x.get('language') or "") or "—"
+        forks = x.get('forks_count')
+        forks = "—" if forks is None else str(forks)
+        upd = (x.get('updated_at') or "")[:10] or "—"
+        rows.append(f'''<tr><td class="rank">{x['rank']}</td><td class="name"><a href="https://github.com/{n}" target="_blank" rel="noopener">{n}</a><div class="desc">{desc}</div><div class="mlang">{lang}</div></td><td>{lang}</td><td class="num">{x['stargazers_count']}</td><td class="num">{forks}</td><td class="num">{upd}</td></tr>''')
+    fetched = html.escape(esp32_meta.get('fetched_at', ''))
+    note = html.escape(esp32_meta.get('note', ''))
+    tab = '<button class="tab" data-t="esp32">ESP32 机器人</button>'
+    panel = f'''<section id="esp32" class="panel"><h2>ESP32 机器人 <span>{len(esp32)} 个仓库 · 按 star 从高到低 · 数据抓取于 {fetched}（北京时间）</span></h2><p class="cnote">来自 GitHub 仓库搜索（多组 ESP32 + 机器人关键词及 topic 组合，合并去重），筛选出用 ESP32 开发板开发的机器人项目，按总 star 数从高到低排列。本分类独立于今日/本周/本月热门。{note}</p><table><thead><tr><th>#</th><th>仓库 / 简介</th><th>语言</th><th class="num">总 star</th><th class="num">fork</th><th class="num">最近更新</th></tr></thead><tbody>{"".join(rows)}</tbody></table>{PAGER}</section>'''
+    return tab, panel
+
+esp32_tab, esp32_html = esp32_panel()
+
+tabs = "".join(f'<button class="tab{" active" if k == "daily" else ""}" data-t="{k}">{labels[k][0]}</button>' for k in labels) + esp32_tab
+panels = "".join(f'<section id="{k}" class="panel{" active" if k == "daily" else ""}"><h2>{labels[k][0]} <span>{len(raw[k])} 个仓库</span></h2>{table(k)}</section>' for k in labels) + esp32_html
 
 page = f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GitHub 热门仓库榜单</title>
 <style>
@@ -35,6 +66,7 @@ table{{width:100%;border-collapse:collapse;font-size:14px}}th,td{{padding:12px 1
 .rank{{color:var(--muted);width:44px}}.name a{{color:var(--accent);font-weight:600;text-decoration:none;word-break:break-all}}.name a:hover{{text-decoration:underline}}.desc{{color:var(--muted);margin-top:4px;line-height:1.5}}
 .src{{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--tag);color:var(--muted);font-size:11px;vertical-align:1px}}
 .mlang{{display:none}}
+.cnote{{margin:0;padding:10px 18px;color:var(--muted);font-size:13px;line-height:1.6;border-bottom:1px solid var(--border)}}
 .num{{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}}.up{{color:var(--up)}}
 .pager{{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;border-top:1px solid var(--border);font-size:13px;color:var(--muted)}}
 .pbtns{{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}}
@@ -43,11 +75,11 @@ table{{width:100%;border-collapse:collapse;font-size:14px}}th,td{{padding:12px 1
 .pbtns button:disabled{{opacity:.45;cursor:default}}.pbtns .gap{{padding:5px 2px}}
 .psize select{{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:6px;padding:4px 6px;font-size:13px}}
 footer{{color:var(--muted);font-size:13px;margin-top:18px;line-height:1.6}}
-@media (max-width:640px){{th:nth-child(3),td:nth-child(3){{display:none}}.mlang{{display:block;margin-top:4px;font-size:12px;color:var(--muted)}}th,td{{padding:10px 8px}}.pager{{padding:10px 8px}}.pbtns{{margin-left:0}}}}
+@media (max-width:640px){{th:nth-child(3),td:nth-child(3),#esp32 th:nth-child(n+5),#esp32 td:nth-child(n+5){{display:none}}.mlang{{display:block;margin-top:4px;font-size:12px;color:var(--muted)}}th,td{{padding:10px 8px}}.pager{{padding:10px 8px}}.pbtns{{margin-left:0}}}}
 </style></head><body><div class="wrap"><h1>GitHub 热门仓库榜单</h1><div class="meta">数据来自 GitHub Trending，更新于 {date}（北京时间）<br>每个榜单先列出 GitHub Trending 全语言总榜（保持原顺序），再用各编程语言的 Trending 榜单去重补充，补充部分按该时段新增 star 数从高到低排列，每类最多 100 个。带“语言榜”标记的仓库来自语言分类榜。</div><div class="tabs">{tabs}</div>{panels}<footer>每个工作日早上自动更新。标有“语言榜”的仓库不在全语言总榜中，而是来自对应语言的 Trending 榜单。</footer></div>
 <script>
 (function(){{
-const KEYS=['daily','weekly','monthly'], SIZES=[20,50,100], DEFAULT_SIZE=20;
+const KEYS=['daily','weekly','monthly'{",'esp32'" if esp32 is not None else ""}], SIZES=[20,50,100], DEFAULT_SIZE=20;
 const tabs=[...document.querySelectorAll('.tab')];
 const state={{}};
 KEYS.forEach(k=>{{const p=document.getElementById(k);state[k]={{page:1,size:DEFAULT_SIZE,rows:[...p.querySelectorAll('tbody tr')],panel:p}};}});
