@@ -1900,5 +1900,677 @@
  "inayina/ros2-robot-digital-twin": {
   "keep": false,
   "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "infrat/oss-rtk": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "jangleboom/RTKRover": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "jangleboom/RTKRoverManager": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "hagre/RVMT_RTCM-VIA-MQTT-TRANSMITTER": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "hagre/RVMR_RTCM-VIA-MQTT-RECEIVER": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "hmd83/ESP_RTK_ROVER": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "jeff-cn/ESP32-ESPNOW-RTK-Radio": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "kopiosubuhtwu/diy-gnss-rtk-um980": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "lebretr/rover-gnss-rtk-esp32": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "Semanuil/RTK_GNSS_Rover": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "aegis1980/dash-gps-rtk2": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "andreadebortoli01/RTK_ESP_LC29HEA_Rover_Webpage": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "Daviqr1/FULL_RTK_BASE_ANY_SENSOR": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "euphdk/esp32-ble-gnss-rtk-rover": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "euphdk/esp32-rtk-rover": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "HB9IIU/ESP32-S3-GNSS-RTK-Base-Rover-Tutorial": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "netmb/KRover": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "rguilmet/RTK-Rover": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "rguilmet/RTK-Rover-Mobile": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "yasunorioi/ntripclient_G5-P3H": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "DeathManOne/RoverQTH": {
+  "keep": false,
+  "reason": "GNSS/RTK 测量“流动站（rover）”，不是机器人"
+ },
+ "Forbes-Automotive/OpenHaldex-C6": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "hirschi-dev/renogy-rover-arduino": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "fr4nk1yn/range-rover-obd-logger": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "VittC/d2lens": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "ProtoGulix/td5-passerelle": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Rondon73/esp32-mems-gauge": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "4tfingers/Archer-A8-battery-solar-": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "bobblesop/esp32-battery-solar-monitor": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "billjuv/ESP32-S3_XiAO-Renogy-LoRa": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "billjuv/ESP32-Renogy-LoRa": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Phantom-ftp/home-assistant-ups-PowerWalker-ua": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Phantom-ftp/home-assistant-ups-PowerWalker-en": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "lemonotype/walker": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "andymann/esp32-midi-processor": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Axion-Security/WiFiSpider": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "matthias1232/spider-farmer-homeassistant": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "mullervg/ggs-esp32-mqtt-bridge": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "PVi1/esphome-twc-control": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "hookmt/waveshare-esp32-s3-touch-lcd-7c": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "hookmt/sodom-spider": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Polinden/ThermostatESP32": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "imaxiaoqi777/Gesture-Mouse-Controller": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "oggo-petersen/openvr-walker-with-python": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "rpmccormick/wroof-wled-spider": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Smartrek/spidermesh_gateway_esp32": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "teamatlaslive/Field-Shift": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "siddheshghuge157/Hydroponics-Internship-project-": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "AleCava01/ESP32-Home-Air-Quality-Monitoring-System": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Nikitha332/Bio-Inspired-Spider-Web-Tremor-Detection-using-ML-model": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "hullas-web/webshooter": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "thufailahd654-ops/webshooterMPU6050": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "aloysius29/Spiderman-webshooter": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Mahmoud20005/Spider-Horus-Vibration-Monitoring": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "OhR4tz/SpiderLamp": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "VasJeni/spider-gven_LED": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "wallago/spider": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "MonstaB/ESP32WarSpider": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "rickx1/spider-puzzle": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Dangield/mutant-spiders-attack": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "arunkarthick246810-collab/spiderman-tft-rtc-clock": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Al-Nabiun/Spider-Man-Edit-Run-on-a-Tiny-OLED-Display-and-ESP32": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "adityadevco/ESP32-OLED-SpiderMan": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "CTAGRAM/aiglass": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "xism4/i-balancer": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "tolgraven/pixTol-ESP": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "duemchen/roverBlinklicht": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "andynesse/PokeWalker": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "eoffers51/rtos-quest": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "killianvog/claude-deck": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "RefriElec/temp-guard": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Wang061/chargereborn": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Qostevytz/Star-tracker-manipulator-code": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "LZ-3D/Frequency-Project": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "canionlabs/WindWalker": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Jett0X/Walker-Project": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "shrutir1299-creator/HydroSense": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Praneeth-Kulathilaka/Rover-4.3": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "JohanJurado04/Repositorio-Proyecto-Final-Vision": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "mrkzukaritas/cps": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "alexandre-mbm/Ocara.RC-FoF": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "pnunez0504/Rossy_hack": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "AVTech1/ESP32-Cam-Walker": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Kamal1229/Adaptive-Environmental-Monitoring-and-Alert-Network": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Abhix126/OpticalTrackingSystem-Camera-based-": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "anan1919bit/Valorant": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "hhchhc1/hanma-p4": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "szf2020/hanma-p4": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "eastpeak001/ThreeIMU-UE-Arm": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "kimjeseo/water_quality_monitoring_raspberry_python": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "lsy051107/esp32s3-edge-ai-hmi-terminal": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "Rjtdeo/adas-lane-object-detection": {
+  "keep": false,
+  "reason": "与机器人无关的项目（rover/walker/spider 等词另有含义）"
+ },
+ "78/xiaozhi-esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "Maggotxy/xiaozhi-esp32-music": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "sysgiven/AI-XiaoPi": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "big-mouth-cn/xiaozhi-esp32-for-talkx": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "waahah/esp-xingzhi": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "qq2213216806/esp32-ai-chat": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "dkmax258/xiaozhi-esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "aven-589/ESP32S3SuperMini-VoiceChat": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "winwill2012/esp32-ai-assistant": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "G-YOUNG01/xiaozhi_esp32s3_lis": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "jh632/xiaozhi_zephyr": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "DD-hit/chat_with_llm_mcp_esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "qinyu6666/mcp-xiaozhi-esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "9000000/xiaozhi-esp32-bk": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "NingZiXi/ChatChatty": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "Daiwei99/04_AI-xiaozhi-chatbot": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "REALGSY/xiaozhi-esp32-forcar": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "tyzuidiao/ESP32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "xiaohau0616/xiaozhi-esp32S3": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "endymion126/JiaoyouApp": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "dingai2046/xiaozhi-esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "silverwolfceh/xiaozhi-esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "joelcedric2/xiaozhi-esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "hoangdanhhieu/xiaozhi-esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "hackers365/xiaozhi-esp32-blufi": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "hackers365/xiaozhi-esp32-keepalive": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "9000000/xiaozhi-esp32-backup": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "silverwolfceh/xiaozhi-esp32-org": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "luckyang167-dotcom/xiaozhi-esp32-bot": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "pcxy668/Chatbot": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "magua159753/xiaozhi-esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "linyuxing-16/xiaozhi-esp32-server": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "linyuxing-16/xiaozhi-esp32": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "LuoCelestial/customizable-ai-chatbot": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "keyeswiki/KE0195-0196-0197-0198": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "Lee-Stone/esp32s3-lvgl-terminal.xiaozhi": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "Mark-IDE/Astrbot-for-xiaozhiai-server": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "Gager-Git-life/ESP32-INMP441-VOICE-INPUT": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "Happy-Frel/xiaozhi-esp32-with-mouth": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "wjhello11/-agent": {
+  "keep": false,
+  "reason": "语音助手/AI 助手生态（未体现机器人本体）"
+ },
+ "s-k-0-1/gps-denied-drone-survey": {
+  "keep": false,
+  "reason": "无人机/飞控项目，不是地面机器人"
+ },
+ "verlab/e1_nano_ros": {
+  "keep": false,
+  "reason": "无人机/飞控项目，不是地面机器人"
+ },
+ "ave-x/skybridge": {
+  "keep": false,
+  "reason": "无人机/飞控项目，不是地面机器人"
+ },
+ "jberezin/RoverLink": {
+  "keep": false,
+  "reason": "无人机/飞控项目，不是地面机器人"
+ },
+ "jakkra/RoverController": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "itsfuad/Rover-Controller": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "rizangg/RZGX-Rover-Controller": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Key2209/Rc_esp32_removectrl": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Punith2664/IPG-Controller": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "DesertEagle9/esp-now-mm-rc-rover": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "rjafari44/ESP32-Remote-Control-PCB": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "ColdThunder11/RoverInput": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "python-shell/esp32_car_controller": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "lhgj0319/esp32-car-controller-android": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Xech3/esp32spider-remote": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "zuiko9/claptrap-cardputer-controller": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "alexdenisova/rover": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Hellco3/FlyerRemoteControler": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "Genie-INSPIRE/reachy-mini-sway-screen": {
+  "keep": false,
+  "reason": "遥控器/手柄/通信配件"
+ },
+ "faizzaidi23/InnoTechRoverStream": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "asnull-li/AICar_ESP32": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "kay-000/quadruped-sensing-controller": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "WZH-MAX/manbokit": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "sirinesioud-hash/ROV_Conception_and_simulation": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "ywj-shalenewinchester/esp32-xiaowei-server": {
+  "keep": false,
+  "reason": "软件界面/仿真/服务端（非机器人本体）"
+ },
+ "xman4242/PS4-ESP32": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "rasheeddo/hexapod_dev_esp32": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "qzmyqkh/parseBLEgamepad": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "YamaNarendraReddy/core-ids": {
+  "keep": false,
+  "reason": "库/SDK/通用工具"
+ },
+ "jmzdd/STM32F103-Robot": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "Kshitijpatil16/Wall-E-on-FPGA": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "Omkar0820/Eklavya-Wall-E-on-FPGA-": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "alihazzem/ekf_vs_madgwick": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
+ },
+ "SUPERMAN4299/rescue_drone": {
+  "keep": false,
+  "reason": "个人作品集/主页"
+ },
+ "0xHamza/Deneyapkart-Uygulamalar-ve-Projeler": {
+  "keep": false,
+  "reason": "课程合集/示例"
+ },
+ "ace-trump-tech/MindPaw": {
+  "keep": false,
+  "reason": "非 ESP32 主控的机器人"
  }
 }
