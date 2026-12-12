@@ -58,8 +58,12 @@ def main():
         log[per] = dict(overall=len(base), extra_unique=len(extra), total=len(lst), per_lang=counts)
         print(per, "overall", len(base), "extra unique", len(extra), "=> total", len(lst), flush=True)
     json.dump(data, open("raw_full.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(data, open("raw.json", "w"), ensure_ascii=False, indent=1)
     log["started"] = started.strftime("%Y-%m-%d %H:%M"); log["finished"] = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     json.dump(log, open("fetch_log.json", "w"), ensure_ascii=False, indent=1)
+    # date.txt 固定使用北京时间 (UTC+8 / Asia/Shanghai)，不依赖系统时区
+    from zoneinfo import ZoneInfo
+    open("date.txt", "w").write(datetime.datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y-%m-%d %H:%M"))
     print(log["started"], "->", log["finished"])
 if __name__ == "__main__":
     main()
