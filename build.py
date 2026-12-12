@@ -11,6 +11,8 @@ if esp32 is not None:
     miss = [x['full_name'] for x in esp32 if x['full_name'] not in zh_esp32]
     if miss:
         print("WARNING missing zh_esp32:", len(miss), miss[:20])
+# X 每日热门（独立数据 x_hot.json，不存在时自动跳过）
+xhot = json.load(open('x_hot.json')) if os.path.exists('x_hot.json') else None
 labels = {"daily": ("今日热门", "今日新增"), "weekly": ("本周热门", "本周新增"), "monthly": ("本月热门", "本月新增")}
 
 missing = [x['name'] for k in raw for x in raw[k] if not zh.get(x['name'])]
@@ -50,8 +52,47 @@ def esp32_panel():
 
 esp32_tab, esp32_html = esp32_panel()
 
-tabs = "".join(f'<button class="tab{" active" if k == "daily" else ""}" data-t="{k}">{labels[k][0]}</button>' for k in labels) + esp32_tab
-panels = "".join(f'<section id="{k}" class="panel{" active" if k == "daily" else ""}"><h2>{labels[k][0]} <span>{len(raw[k])} 个仓库</span></h2>{table(k)}</section>' for k in labels) + esp32_html
+def fmt_num(n):
+    if n is None:
+        return "—"
+    if n >= 100000000:
+        return f"{n/100000000:.1f}亿".replace(".0亿","亿")
+    if n >= 10000:
+        return f"{n/10000:.1f}万".replace(".0万","万")
+    return str(n)
+
+def xhot_panel():
+    if not xhot or not xhot.get('items'):
+        return "", ""
+    items = xhot['items']
+    cats = xhot.get('categories') or []
+    cards = []
+    for x in items:
+        u = html.escape(x['username'])
+        name = html.escape(x['author_name'])
+        cat = html.escape(x['category'])
+        url = html.escape(x['url'])
+        views = x.get('views')
+        stats = (f'<span title="点赞 {x["likes"]:,}">❤ <b>{fmt_num(x["likes"])}</b> 点赞</span>'
+                 f'<span title="转发 {x["reposts"]:,}">🔁 <b>{fmt_num(x["reposts"])}</b> 转发</span>'
+                 f'<span title="回复 {x["replies"]:,}">💬 <b>{fmt_num(x["replies"])}</b> 回复</span>')
+        if views:
+            stats += f'<span title="浏览 {views:,}">👁 <b>{fmt_num(views)}</b> 浏览</span>'
+        cards.append(f'''<article class="xcard" data-rank="{x['rank']}" data-cat="{cat}"><div class="xhead"><span class="xrank">#{x['rank']}</span><span class="xcat">{cat}</span><span class="xtime">{html.escape(x['created_local'])}</span></div><div class="xauthor"><a href="https://x.com/{u}" target="_blank" rel="noopener">{name}</a> <span class="xuser">@{u}</span></div><p class="xsum">{html.escape(x['summary'])}</p><blockquote class="xquote">{html.escape(x['excerpt'])}</blockquote><div class="xstats">{stats}</div><a class="xlink" href="{url}" target="_blank" rel="noopener">查看原帖 ↗</a></article>''')
+    chips = f'<button class="xchip active" data-c="">全部 ({len(items)})</button>' + "".join(f'<button class="xchip" data-c="{html.escape(c["name"])}">{html.escape(c["name"])} ({c["count"]})</button>' for c in cats)
+    views_sw = '<div class="xviews"><button class="xview active" data-v="cat">按分类展示</button><button class="xview" data-v="top">总榜 Top 20</button></div>'
+    stat = f'共 {len(items)} 条 · 按分类展示 · 排序依据：{html.escape(xhot.get("sort_rule", "点赞数从高到低"))} · 更新于 {html.escape(xhot.get("updated_at", ""))} ({html.escape(xhot.get("timezone", ""))})'
+    win = xhot.get('window') or {}
+    note = html.escape(xhot.get('method', ''))
+    tab = '<button class="tab" data-t="xhot">X 每日热门</button>'
+    panel = f'''<section id="xhot" class="panel"><h2>X 每日热门 <span id="xstat">{stat}</span></h2><p class="cnote">抓取范围：过去 24 小时（UTC {html.escape(win.get('start_utc','')[:16].replace('T',' '))} 至 {html.escape(win.get('end_utc','')[:16].replace('T',' '))}）。{note}每日自动更新；独立于 GitHub 榜单。</p><div class="xbar"><div class="xchips">{chips}</div>{views_sw}</div><div id="xlist" class="xlist"></div><div id="xpool" hidden>{"".join(cards)}</div></section>'''
+    return tab, panel
+
+xhot_tab, xhot_html = xhot_panel()
+
+
+tabs = "".join(f'<button class="tab{" active" if k == "daily" else ""}" data-t="{k}">{labels[k][0]}</button>' for k in labels) + esp32_tab + xhot_tab
+panels = "".join(f'<section id="{k}" class="panel{" active" if k == "daily" else ""}"><h2>{labels[k][0]} <span>{len(raw[k])} 个仓库</span></h2>{table(k)}</section>' for k in labels) + esp32_html + xhot_html
 
 page = f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GitHub 热门仓库榜单</title>
 <style>
@@ -74,15 +115,27 @@ table{{width:100%;border-collapse:collapse;font-size:14px}}th,td{{padding:12px 1
 .pbtns button.cur{{background:var(--accent);border-color:var(--accent);color:#fff}}
 .pbtns button:disabled{{opacity:.45;cursor:default}}.pbtns .gap{{padding:5px 2px}}
 .psize select{{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:6px;padding:4px 6px;font-size:13px}}
+.xbar{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--border)}}
+.xchips,.xviews{{display:flex;flex-wrap:wrap;gap:6px}}.xchip,.xview{{border:1px solid var(--border);background:var(--card);color:var(--text);padding:5px 12px;border-radius:999px;font-size:13px;cursor:pointer}}.xchip.active,.xview.active{{background:var(--accent);border-color:var(--accent);color:#fff}}
+.xlist{{padding:6px 18px 18px}}.xgroup h3{{margin:18px 0 10px;font-size:16px}}.xgroup h3 span{{font-size:12px;color:var(--muted);font-weight:normal;margin-left:6px}}
+.xgrid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px;margin-top:12px}}.xgroup .xgrid{{margin-top:0}}
+.xcard{{border:1px solid var(--border);border-radius:10px;padding:12px 14px;background:var(--bg);display:flex;flex-direction:column;gap:8px;min-width:0}}
+.xhead{{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted)}}.xrank{{font-weight:700;color:var(--accent);font-size:15px}}.xcat{{background:var(--tag);padding:1px 8px;border-radius:999px}}.xtime{{margin-left:auto}}
+.xauthor{{font-size:14px;overflow-wrap:anywhere}}.xauthor a{{color:var(--accent);font-weight:600;text-decoration:none}}.xauthor a:hover{{text-decoration:underline}}.xuser{{color:var(--muted)}}
+.xsum{{margin:0;line-height:1.6;font-size:14px;overflow-wrap:anywhere}}.xquote{{margin:0;padding:6px 10px;border-left:3px solid var(--border);color:var(--muted);font-size:12.5px;line-height:1.5;overflow-wrap:anywhere;max-height:6.2em;overflow:hidden}}
+.xstats{{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted)}}.xstats b{{color:var(--text);font-weight:600}}.xlink{{color:var(--accent);font-size:13px;text-decoration:none;margin-top:auto}}.xlink:hover{{text-decoration:underline}}
+.xempty{{padding:20px;color:var(--muted)}}
+#xhot h2 span{{display:inline-block;line-height:1.5}}
+@media (max-width:640px){{.xlist{{padding:4px 10px 14px}}.xbar{{padding:10px}}.xgrid{{grid-template-columns:1fr}}}}
 footer{{color:var(--muted);font-size:13px;margin-top:18px;line-height:1.6}}
 @media (max-width:640px){{th:nth-child(3),td:nth-child(3),#esp32 th:nth-child(n+5),#esp32 td:nth-child(n+5){{display:none}}.mlang{{display:block;margin-top:4px;font-size:12px;color:var(--muted)}}th,td{{padding:10px 8px}}.pager{{padding:10px 8px}}.pbtns{{margin-left:0}}}}
 </style></head><body><div class="wrap"><h1>GitHub 热门仓库榜单</h1><div class="meta">数据来自 GitHub Trending，更新于 {date}（北京时间）<br>每个榜单先列出 GitHub Trending 全语言总榜（保持原顺序），再用各编程语言的 Trending 榜单去重补充，补充部分按该时段新增 star 数从高到低排列，每类最多 100 个。带“语言榜”标记的仓库来自语言分类榜。</div><div class="tabs">{tabs}</div>{panels}<footer>每个工作日早上自动更新。标有“语言榜”的仓库不在全语言总榜中，而是来自对应语言的 Trending 榜单。</footer></div>
 <script>
 (function(){{
-const KEYS=['daily','weekly','monthly'{",'esp32'" if esp32 is not None else ""}], SIZES=[20,50,100], DEFAULT_SIZE=20;
+const KEYS=['daily','weekly','monthly'{",'esp32'" if esp32 is not None else ""}{",'xhot'" if xhot_tab else ""}], PAGED=KEYS.filter(k=>k!=='xhot'), SIZES=[20,50,100], DEFAULT_SIZE=20;
 const tabs=[...document.querySelectorAll('.tab')];
 const state={{}};
-KEYS.forEach(k=>{{const p=document.getElementById(k);state[k]={{page:1,size:DEFAULT_SIZE,rows:[...p.querySelectorAll('tbody tr')],panel:p}};}});
+PAGED.forEach(k=>{{const p=document.getElementById(k);state[k]={{page:1,size:DEFAULT_SIZE,rows:[...p.querySelectorAll('tbody tr')],panel:p}};}});
 let cur='daily';
 function pages(k){{const s=state[k];return Math.max(1,Math.ceil(s.rows.length/s.size));}}
 function pageList(p,n){{
@@ -105,17 +158,35 @@ function render(k){{
   pg.querySelector('select').value=String(s.size);
 }}
 function scrollTop(k){{const top=state[k].panel.getBoundingClientRect().top+window.scrollY-12; if(window.scrollY>top)window.scrollTo({{top:top}});}}
-function writeHash(){{const s=state[cur];let h='#'+cur;const q=[];if(s.page>1)q.push('p='+s.page);if(s.size!==DEFAULT_SIZE)q.push('n='+s.size);if(q.length)h+='&'+q.join('&');if(location.hash!==h)history.replaceState(null,'',h);}}
+function writeHash(){{let h='#'+cur;const q=[];if(cur==='xhot'){{if(xs.c)q.push('c='+encodeURIComponent(xs.c));if(xs.v!=='cat')q.push('v=top');if(q.length)h+='&'+q.join('&');if(location.hash!==h)history.replaceState(null,'',h);return;}}const s=state[cur];if(s.page>1)q.push('p='+s.page);if(s.size!==DEFAULT_SIZE)q.push('n='+s.size);if(q.length)h+='&'+q.join('&');if(location.hash!==h)history.replaceState(null,'',h);}}
 function show(k){{cur=k;tabs.forEach(b=>b.classList.toggle('active',b.dataset.t===k));KEYS.forEach(x=>document.getElementById(x).classList.toggle('active',x===k));}}
 function readHash(){{
   const parts=location.hash.slice(1).split('&'); const k=parts[0];
   if(!KEYS.includes(k)) return;
+  if(k==='xhot'){{parts.slice(1).forEach(q=>{{const i=q.indexOf('=');const a=q.slice(0,i),b=decodeURIComponent(q.slice(i+1));if(a==='c')xs.c=b;if(a==='v')xs.v=(b==='top'?'top':'cat');}});xRender();show(k);return;}}
   const s=state[k]; let p=1,size=DEFAULT_SIZE;
   parts.slice(1).forEach(q=>{{const [a,b]=q.split('='); if(a==='p'&&/^\\d+$/.test(b))p=+b; if(a==='n'&&SIZES.includes(+b))size=+b;}});
   s.page=p; s.size=size; render(k); show(k);
 }}
 tabs.forEach(b=>b.onclick=()=>{{show(b.dataset.t);writeHash();}});
-KEYS.forEach(k=>{{state[k].panel.querySelector('select').onchange=e=>{{const s=state[k];const first=(s.page-1)*s.size;s.size=+e.target.value;s.page=Math.floor(first/s.size)+1;render(k);if(k===cur)writeHash();}};render(k);}});
+PAGED.forEach(k=>{{state[k].panel.querySelector('select').onchange=e=>{{const s=state[k];const first=(s.page-1)*s.size;s.size=+e.target.value;s.page=Math.floor(first/s.size)+1;render(k);if(k===cur)writeHash();}};render(k);}});
+const xs={{c:'',v:'cat'}};
+const xpool=document.getElementById('xpool');
+function xRender(){{
+  if(!xpool) return;
+  const list=document.getElementById('xlist');
+  const cards=[...xpool.querySelectorAll('.xcard')].sort((a,b)=>a.dataset.rank-b.dataset.rank).filter(c=>!xs.c||c.dataset.cat===xs.c);
+  list.innerHTML='';
+  document.querySelectorAll('.xchip').forEach(b=>b.classList.toggle('active',b.dataset.c===xs.c));
+  document.querySelectorAll('.xview').forEach(b=>b.classList.toggle('active',b.dataset.v===xs.v));
+  if(!cards.length){{list.innerHTML='<div class="xempty">该分类暂无内容</div>';return;}}
+  if(xs.v==='top'){{const g=document.createElement('div');g.className='xgrid';cards.forEach(c=>g.appendChild(c.cloneNode(true)));list.appendChild(g);return;}}
+  const order=[...document.querySelectorAll('.xchip')].map(b=>b.dataset.c).filter(Boolean);
+  order.forEach(cat=>{{const cs=cards.filter(c=>c.dataset.cat===cat);if(!cs.length)return;const sec=document.createElement('div');sec.className='xgroup';const h=document.createElement('h3');h.innerHTML='';h.textContent=cat;const sp=document.createElement('span');sp.textContent=cs.length+' 条';h.appendChild(sp);sec.appendChild(h);const g=document.createElement('div');g.className='xgrid';cs.forEach(c=>g.appendChild(c.cloneNode(true)));sec.appendChild(g);list.appendChild(sec);}});
+}}
+document.querySelectorAll('.xchip').forEach(b=>b.onclick=()=>{{xs.c=b.dataset.c;xRender();writeHash();}});
+document.querySelectorAll('.xview').forEach(b=>b.onclick=()=>{{xs.v=b.dataset.v;xRender();writeHash();}});
+xRender();
 readHash();
 window.addEventListener('hashchange',readHash);
 }})();
