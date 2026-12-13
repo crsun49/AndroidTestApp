@@ -1,16 +1,19 @@
 import re, os, time, json, html, subprocess, sys, datetime
-LANGS = """python javascript typescript go rust java c c++ c# php ruby swift kotlin dart shell html css vue jupyter-notebook markdown lua zig scala r elixir haskell objective-c powershell dockerfile cmake astro svelte clojure ocaml nim crystal erlang julia perl tex makefile groovy f# solidity vim-script less scss emacs-lisp starlark hcl yaml nix common-lisp scheme awk batchfile fish assembly gdscript glsl hlsl fortran matlab cuda json toml""".split()
+LANGS = """python typescript javascript go rust java c++ c c# php ruby swift kotlin dart shell vue html css jupyter-notebook zig lua cuda dockerfile svelte astro""".split()
 PERIODS = ["daily", "weekly", "monthly"]
 CACHE = "cache"
 os.makedirs(CACHE, exist_ok=True)
 def slug(l): return l.replace("+", "%2B").replace("#", "%23")
 def get(url, path):
-    for attempt in range(3):
-        r = subprocess.run(["curl", "-s", "-L", "-A", "Mozilla/5.0", "-o", path, "-w", "%{http_code}", url], capture_output=True, text=True)
-        if r.stdout == "200": return True
-        if r.stdout == "404": return False
-        time.sleep(3)
-    print("FAIL", url, r.stdout, file=sys.stderr); return False
+    import random
+    code = ""
+    for attempt in range(4):
+        r = subprocess.run(["curl", "-s", "-L", "--compressed", "--max-time", "15", "--connect-timeout", "8", "-A", "Mozilla/5.0", "-o", path, "-w", "%{http_code}", url], capture_output=True, text=True)
+        code = r.stdout
+        if code == "200" and r.returncode == 0: return True
+        if code == "404": return False
+        time.sleep(1.5 * (attempt + 1) + random.random())
+    print("FAIL", url, code, file=sys.stderr); return False
 def parse(path):
     s = open(path, encoding="utf-8").read()
     out = []
@@ -30,27 +33,37 @@ def parse(path):
         out.append(dict(name=name, lang=lang, stars=stars, period=period, desc=desc))
     return out
 
+def fetch_one(job):
+    import random
+    per, lg = job
+    time.sleep(random.random() * 0.3)
+    if lg is None:
+        path = f"{CACHE}/all_{per}.html"; url = f"https://github.com/trending?since={per}"
+    else:
+        path = f"{CACHE}/{slug(lg).replace('%','')}_{per}.html"; url = f"https://github.com/trending/{slug(lg)}?since={per}"
+    ok = get(url, path)
+    return (per, lg), (parse(path) if ok else [])
+
 def main():
+    from concurrent.futures import ThreadPoolExecutor
     started = datetime.datetime.now()
     data = {}; log = {}
+    jobs = [(per, lg) for per in PERIODS for lg in [None] + LANGS]
+    with ThreadPoolExecutor(max_workers=5) as ex_pool:
+        results = dict(ex_pool.map(fetch_one, jobs))
     for per in PERIODS:
-        path = f"{CACHE}/all_{per}.html"
-        ok = get(f"https://github.com/trending?since={per}", path); time.sleep(1)
-        base = parse(path) if ok else []
+        base = results[(per, None)]
         seen = {x["name"] for x in base}
         extra = {}; counts = {"all": len(base)}
         for lg in LANGS:
-            path = f"{CACHE}/{slug(lg).replace('%','')}_{per}.html"
-            ok = get(f"https://github.com/trending/{slug(lg)}?since={per}", path); time.sleep(0.8)
-            rows = parse(path) if ok else []
+            rows = results[(per, lg)]
             counts[lg] = len(rows)
             for x in rows:
                 if x["name"] in seen: continue
                 extra.setdefault(x["name"], x)
         num = lambda x: int(x["period"].replace(",", "") or 0)
         ex = sorted(extra.values(), key=lambda x: -num(x))
-        lst = base + ex
-        lst = lst[:100]
+        lst = (base + ex)[:100]
         for i, x in enumerate(lst):
             x["rank"] = i + 1
             x["source"] = "trending" if i < len(base) else "language"
