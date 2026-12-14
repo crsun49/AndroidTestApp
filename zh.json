@@ -341,5 +341,10 @@
  "Tencent/LoopForge": "面向编程智能体交付的自托管工作流，用脚本和人工审批关卡编排 CodeBuddy、Codex 和 Claude Code，也包含本地工作流。",
  "n8n-io/n8n": "具备原生 AI 能力的 Fair-code 工作流自动化平台，可视化搭建结合自定义代码，支持自托管或云端，集成 400+ 服务。",
  "vercel-labs/agent-skills": "Vercel 官方的智能体技能合集。",
- "tailscale/tailscale": "最简单、最安全的 WireGuard 与双因素认证组网方案。"
+ "tailscale/tailscale": "最简单、最安全的 WireGuard 与双因素认证组网方案。",
+ "openai/openai-cookbook": "OpenAI API 的示例代码与使用指南合集。",
+ "pterodactyl/panel": "免费开源的游戏服务器管理面板，用 Docker 容器隔离运行各个游戏服务器，并提供直观的网页界面。",
+ "HeyOkay/HaloBattery": "在 Windows 系统托盘中显示无线设备电量的小工具，基于 C#/.NET NativeAOT，并提供按需打开的 WinUI 设置界面。",
+ "topjohnwu/Magisk": "面向 Android 的开源工具套件，自称“The Magic Mask for Android”。",
+ "elie222/inbox-zero": "开源的 AI 个人邮件助理应用，帮助用户更快处理邮件、实现收件箱清零。"
 }
