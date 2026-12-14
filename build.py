@@ -7,6 +7,8 @@ date = open('date.txt').read().strip() if os.path.exists('date.txt') else ""
 esp32 = json.load(open('esp32_repos.json')) if os.path.exists('esp32_repos.json') else None
 zh_esp32 = json.load(open('zh_esp32.json')) if os.path.exists('zh_esp32.json') else {}
 esp32_meta = json.load(open('esp32_meta.json')) if os.path.exists('esp32_meta.json') else {}
+esp32_thumbs = json.load(open('esp32_thumbs.json')) if os.path.exists('esp32_thumbs.json') else {}
+esp32_thumb_map = (esp32_thumbs.get('thumbs') or {}) if isinstance(esp32_thumbs, dict) else {}
 if esp32 is not None:
     miss = [x['full_name'] for x in esp32 if x['full_name'] not in zh_esp32]
     if miss:
@@ -32,6 +34,20 @@ def table(key):
 
 PAGER = '''<div class="pager"><div class="pinfo"></div><div class="pbtns"></div><label class="psize">每页 <select aria-label="每页显示数量"><option value="20" selected>20</option><option value="50">50</option><option value="100">100</option></select> 个</label></div>'''
 
+def esp32_thumb_html(full_name):
+    """标题前缩略图：有图用远程 URL（懒加载），无图用占位。"""
+    info = esp32_thumb_map.get(full_name) or {}
+    url = info.get('url') if isinstance(info, dict) else None
+    alt = html.escape((info.get('alt') if isinstance(info, dict) else None) or full_name)
+    if url:
+        u = html.escape(url, quote=True)
+        return (
+            f'<button type="button" class="thumb-btn" data-full="{u}" aria-label="查看 {alt} 大图">'
+            f'<img class="thumb" data-src="{u}" alt="{alt}" width="56" height="56" decoding="async">'
+            f'</button>'
+        )
+    return '<span class="thumb thumb-ph" title="暂无机器人图片" aria-hidden="true"></span>'
+
 def esp32_panel():
     if esp32 is None:
         return "", ""
@@ -43,11 +59,36 @@ def esp32_panel():
         forks = x.get('forks_count')
         forks = "—" if forks is None else str(forks)
         upd = (x.get('updated_at') or "")[:10] or "—"
-        rows.append(f'''<tr><td class="rank">{x['rank']}</td><td class="name"><a href="https://github.com/{n}" target="_blank" rel="noopener">{n}</a><div class="desc">{desc}</div><div class="mlang">{lang}</div></td><td>{lang}</td><td class="num">{x['stargazers_count']}</td><td class="num">{forks}</td><td class="num">{upd}</td></tr>''')
+        thumb = esp32_thumb_html(x['full_name'])
+        rows.append(
+            f'''<tr><td class="rank">{x['rank']}</td>'''
+            f'''<td class="name"><div class="repo-line">{thumb}<div class="repo-main">'''
+            f'''<a href="https://github.com/{n}" target="_blank" rel="noopener">{n}</a>'''
+            f'''<div class="desc">{desc}</div><div class="mlang">{lang}</div></div></div></td>'''
+            f'''<td>{lang}</td><td class="num">{x['stargazers_count']}</td>'''
+            f'''<td class="num">{forks}</td><td class="num">{upd}</td></tr>'''
+        )
     fetched = html.escape(esp32_meta.get('fetched_at', ''))
     note = html.escape(esp32_meta.get('note', ''))
+    stats = esp32_thumbs.get('stats') if isinstance(esp32_thumbs, dict) else None
+    thumb_note = ''
+    if isinstance(stats, dict) and stats.get('total'):
+        thumb_note = (
+            f" 列表缩略图来自各仓库 README 中最像机器人外观的一张图"
+            f"（有图 {stats.get('with_image', 0)} 个，占位 {stats.get('placeholder', 0)} 个）；"
+            f"点击可放大查看。"
+        )
     tab = '<button class="tab" data-t="esp32">ESP32 机器人</button>'
-    panel = f'''<section id="esp32" class="panel"><h2>ESP32 机器人 <span>{len(esp32)} 个仓库 · 按 star 从高到低 · 数据抓取于 {fetched}（北京时间）</span></h2><p class="cnote">来自 GitHub 仓库搜索（多组 ESP32 + 机器人关键词及 topic 组合，合并去重），筛选出用 ESP32 开发板开发的机器人项目，按总 star 数从高到低排列。本分类独立于今日/本周/本月热门。{note}</p><table><thead><tr><th>#</th><th>仓库 / 简介</th><th>语言</th><th class="num">总 star</th><th class="num">fork</th><th class="num">最近更新</th></tr></thead><tbody>{"".join(rows)}</tbody></table>{PAGER}</section>'''
+    panel = (
+        f'''<section id="esp32" class="panel"><h2>ESP32 机器人 <span>{len(esp32)} 个仓库 · 按 star 从高到低 · 数据抓取于 {fetched}（北京时间）</span></h2>'''
+        f'''<p class="cnote">来自 GitHub 仓库搜索（多组 ESP32 + 机器人关键词及 topic 组合，合并去重），筛选出用 ESP32 开发板开发的机器人项目，按总 star 数从高到低排列。本分类独立于今日/本周/本月热门。{note}{thumb_note}</p>'''
+        f'''<table><thead><tr><th>#</th><th>仓库 / 简介</th><th>语言</th><th class="num">总 star</th><th class="num">fork</th><th class="num">最近更新</th></tr></thead>'''
+        f'''<tbody>{"".join(rows)}</tbody></table>{PAGER}</section>'''
+        '''<div id="lightbox" class="lightbox" hidden>'''
+        '''<button type="button" class="lb-close" aria-label="关闭">×</button>'''
+        '''<img class="lb-img" alt="放大预览">'''
+        '''</div>'''
+    )
     return tab, panel
 
 esp32_tab, esp32_html = esp32_panel()
@@ -128,7 +169,7 @@ table{{width:100%;border-collapse:collapse;font-size:14px}}th,td{{padding:12px 1
 #xhot h2 span{{display:inline-block;line-height:1.5}}
 @media (max-width:640px){{.xlist{{padding:4px 10px 14px}}.xbar{{padding:10px}}.xgrid{{grid-template-columns:1fr}}}}
 footer{{color:var(--muted);font-size:13px;margin-top:18px;line-height:1.6}}
-@media (max-width:640px){{th:nth-child(3),td:nth-child(3),#esp32 th:nth-child(n+5),#esp32 td:nth-child(n+5){{display:none}}.mlang{{display:block;margin-top:4px;font-size:12px;color:var(--muted)}}th,td{{padding:10px 8px}}.pager{{padding:10px 8px}}.pbtns{{margin-left:0}}}}
+.repo-line{{display:flex;align-items:flex-start;gap:10px;min-width:0}}.repo-main{{min-width:0;flex:1}}.thumb-btn{{display:block;padding:0;border:1px solid var(--border);border-radius:8px;background:var(--tag);cursor:zoom-in;flex:0 0 auto;overflow:hidden;line-height:0}}.thumb-btn:focus-visible{{outline:2px solid var(--accent);outline-offset:2px}}.thumb{{width:56px;height:56px;object-fit:cover;display:block;background:var(--tag)}}.thumb-ph{{display:inline-block;width:56px;height:56px;border-radius:8px;border:1px dashed var(--border);background:linear-gradient(135deg,var(--tag) 0%,var(--bg) 100%);flex:0 0 auto;position:relative}}.thumb-ph::after{{content:"🤖";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:22px;opacity:.55}}.lightbox{{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.78);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}}.lightbox[hidden]{{display:none!important}}.lb-img{{max-width:min(960px,96vw);max-height:90vh;object-fit:contain;border-radius:8px;box-shadow:0 8px 40px rgba(0,0,0,.45);background:#111;cursor:default}}.lb-close{{position:fixed;top:14px;right:18px;width:40px;height:40px;border:none;border-radius:999px;background:rgba(255,255,255,.92);color:#111;font-size:28px;line-height:1;cursor:pointer;z-index:1001}}.lb-close:hover{{background:#fff}}@media (max-width:640px){{.thumb,.thumb-ph,.thumb-btn .thumb{{width:44px;height:44px}}.thumb-btn,.thumb-ph{{width:44px;height:44px}}.repo-line{{gap:8px}}}}@media (max-width:640px){{th:nth-child(3),td:nth-child(3),#esp32 th:nth-child(n+5),#esp32 td:nth-child(n+5){{display:none}}.mlang{{display:block;margin-top:4px;font-size:12px;color:var(--muted)}}th,td{{padding:10px 8px}}.pager{{padding:10px 8px}}.pbtns{{margin-left:0}}}}
 </style></head><body><div class="wrap"><h1>GitHub 热门仓库榜单</h1><div class="meta">数据来自 GitHub Trending，更新于 {date}（北京时间）<br>每个榜单先列出 GitHub Trending 全语言总榜（保持原顺序），再用各编程语言的 Trending 榜单去重补充，补充部分按该时段新增 star 数从高到低排列，每类最多 100 个。带“语言榜”标记的仓库来自语言分类榜。</div><div class="tabs">{tabs}</div>{panels}<footer>每个工作日早上自动更新。标有“语言榜”的仓库不在全语言总榜中，而是来自对应语言的 Trending 榜单。</footer></div>
 <script>
 (function(){{
@@ -147,7 +188,7 @@ function pageList(p,n){{
 function render(k){{
   const s=state[k], n=pages(k); s.page=Math.min(Math.max(1,s.page),n);
   const a=(s.page-1)*s.size, b=Math.min(a+s.size,s.rows.length);
-  s.rows.forEach((r,i)=>{{r.style.display=(i>=a&&i<b)?'':'none';}});
+  s.rows.forEach((r,i)=>{{const on=(i>=a&&i<b);r.style.display=on?'':'none';if(on&&s.panel.classList.contains('active'))loadThumbs(r);else unloadThumbs(r);}});
   const pg=s.panel.querySelector('.pager');
   pg.querySelector('.pinfo').textContent='第 '+s.page+' / '+n+' 页 · 显示第 '+(s.rows.length?a+1:0)+'–'+b+' 名 · 共 '+s.rows.length+' 个仓库';
   const box=pg.querySelector('.pbtns'); box.innerHTML='';
@@ -159,7 +200,7 @@ function render(k){{
 }}
 function scrollTop(k){{const top=state[k].panel.getBoundingClientRect().top+window.scrollY-12; if(window.scrollY>top)window.scrollTo({{top:top}});}}
 function writeHash(){{let h='#'+cur;const q=[];if(cur==='xhot'){{if(xs.c)q.push('c='+encodeURIComponent(xs.c));if(xs.v!=='cat')q.push('v=top');if(q.length)h+='&'+q.join('&');if(location.hash!==h)history.replaceState(null,'',h);return;}}const s=state[cur];if(s.page>1)q.push('p='+s.page);if(s.size!==DEFAULT_SIZE)q.push('n='+s.size);if(q.length)h+='&'+q.join('&');if(location.hash!==h)history.replaceState(null,'',h);}}
-function show(k){{cur=k;tabs.forEach(b=>b.classList.toggle('active',b.dataset.t===k));KEYS.forEach(x=>document.getElementById(x).classList.toggle('active',x===k));}}
+function show(k){{cur=k;tabs.forEach(b=>b.classList.toggle('active',b.dataset.t===k));KEYS.forEach(x=>document.getElementById(x).classList.toggle('active',x===k));if(state[k])render(k);}}
 function readHash(){{
   const parts=location.hash.slice(1).split('&'); const k=parts[0];
   if(!KEYS.includes(k)) return;
@@ -186,6 +227,21 @@ function xRender(){{
 }}
 document.querySelectorAll('.xchip').forEach(b=>b.onclick=()=>{{xs.c=b.dataset.c;xRender();writeHash();}});
 document.querySelectorAll('.xview').forEach(b=>b.onclick=()=>{{xs.v=b.dataset.v;xRender();writeHash();}});
+
+function loadThumbs(row){{row.querySelectorAll('img.thumb[data-src]').forEach(img=>{{if(!img.getAttribute('src')){{img.src=img.dataset.src;img.loading='lazy';}}}});}}
+function unloadThumbs(row){{row.querySelectorAll('img.thumb[data-src]').forEach(img=>{{if(img.getAttribute('src')){{img.removeAttribute('src');}}}});}}
+(function setupLightbox(){{
+  const box=document.getElementById('lightbox'); if(!box) return;
+  const img=box.querySelector('.lb-img');
+  const closeBtn=box.querySelector('.lb-close');
+  function open(url){{img.src=url;box.hidden=false;document.body.style.overflow='hidden';}}
+  function close(){{box.hidden=true;img.removeAttribute('src');document.body.style.overflow='';}}
+  document.addEventListener('click',e=>{{const btn=e.target.closest('.thumb-btn'); if(!btn) return; e.preventDefault(); open(btn.dataset.full);}});
+  box.addEventListener('click',e=>{{if(e.target===box)close();}});
+  closeBtn.addEventListener('click',e=>{{e.stopPropagation();close();}});
+  img.addEventListener('click',e=>e.stopPropagation());
+  document.addEventListener('keydown',e=>{{if(e.key==='Escape'&&!box.hidden)close();}});
+}})();
 xRender();
 readHash();
 window.addEventListener('hashchange',readHash);
